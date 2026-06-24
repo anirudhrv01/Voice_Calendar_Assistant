@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎙️ NovaVoice AI — Production-Grade Gemini Live API Voice Agent Platform
 
 > Ultra-low latency, real-time conversational AI voice platform powered by Gemini Live API, FastAPI, WebSockets, and modular voice infrastructure.
@@ -182,3 +183,6 @@ To initiate the fully autonomous real-time voice experience, start both the secu
 3. Click the **🎙️** button and speak naturally:
    > *"Hi Charon, check if my calendar is free tomorrow, and if I have time in the afternoon, please book a NovaVoice demo!"*
 4. View the scrolling console logs and interactive tool cards in real-time as Gemini checks slots, determines availability, and pushes the booking to your Google Calendar!
+=======
+# Voice_Calendar_Assistant
+>>>>>>> 6df4559e1a24f18fc3e1674c05b429aad445a6dc
